@@ -258,6 +258,8 @@
         .row .logo {
             width: 20px;
             height: 20px;
+            aspect-ratio: 1 / 1;
+            overflow: hidden;
             border-radius: 4px;
             display: grid;
             place-items: center;
@@ -265,6 +267,14 @@
             color: var(--text);
             background: var(--bg-2);
             box-shadow: 0 0 0 1px var(--line);
+        }
+
+        .row .logo img {
+            width: 100%;
+            height: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: contain;
+            display: block;
         }
 
         .row .role {
@@ -444,11 +454,11 @@
         <section class="fade" style="animation-delay:.26s">
             <h2>Work Life</h2>
             <div class="rows">
-                <div class="row"><span class="logo">VB</span><span class="role">Student Developer</span><span
+                <div class="row"><span class="logo"><img src="public/bear_logo.png" alt="VIP BEAR Team"></span><span class="role">Student Developer</span><span
                         class="co">VIP BEAR Team, Stony Brook</span><time>Now</time></div>
-                <div class="row"><span class="logo">C</span><span class="role">Graphbook Intern</span><span
+                <div class="row"><span class="logo"><img src="public/cerbrec_logo.png" alt="Cerbrec"></span><span class="role">Graphbook Intern</span><span
                         class="co">Cerbrec</span><time>2025</time></div>
-                <div class="row"><span class="logo">GA</span><span class="role">Business Systems Intern</span><span
+                <div class="row"><span class="logo"><img src="public/grant_associates_logo.png" alt="Grant Associates"></span><span class="role">Business Systems Intern</span><span
                         class="co">Grant Associates</span><time>2024</time></div>
             </div>
         </section>
@@ -457,7 +467,7 @@
             <h2>Projects</h2>
             <div class="rows">
                 <!-- Project with a link -->
-                <div class="row"><a href="https://YOUR-LINK-HERE" target="_blank"
+                <div class="row"><a href="https://vidsurion.jeffypun.me/" target="_blank"
                         rel="noopener">Vidsurion<span>↗</span></a><span class="desc">Movie and TV discovery across 1M+
                         titles</span><time>2026</time></div>
             </div>
